@@ -45,6 +45,7 @@ export default App;
 ID: G-8RFD9BKS93
 
 might have to add this ID to the code below:
+
 `<!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
 <script>
@@ -52,5 +53,4 @@ might have to add this ID to the code below:
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'GA_TRACKING_ID');
-</script>
-`
+</script>`
