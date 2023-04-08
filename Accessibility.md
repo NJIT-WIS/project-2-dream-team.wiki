@@ -16,7 +16,8 @@ Similarly, to include an aria-describedby attribute in a label element, you coul
 
 `<label htmlFor="username" aria-describedby="username-description">Username:</label>
 <input id="username" aria-describedby="username-description" type="text" />
-<p id="username-description">Please enter your username</p>`
+<p id="username-description">Please enter your username</p>
+`
 
 Note that in the above example, we use the htmlFor prop instead of the for attribute to associate the label with the input.
 
