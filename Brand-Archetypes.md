@@ -2,6 +2,21 @@ Brand archetypes are a set of universal, symbolic characters or personas that re
 
 There are twelve primary brand archetypes, including the Innocent, the Explorer, the Sage, the Hero, the Outlaw, the Magician, the Regular Guy/Girl, the Lover, the Jester, the Caregiver, the Creator, and the Ruler. Each archetype has its own unique characteristics, values, and traits that can be used to create a brand's identity and guide its messaging, tone, and communication strategy.
 
+## Twelve brand archetypes are:
+
+1. The Innocent: Represents purity, simplicity, and sincerity. Example brands include Dove and Coca-Cola.
+2. The Explorer: Represents adventure, freedom, and discovering new things. Example brands include Patagonia and Jeep.
+3. The Sage: Represents wisdom, knowledge, and insight. Example brands include Google and TED.
+4. The Hero: Represents courage, strength, and determination. Example brands include Nike and FedEx.
+5. The Outlaw: Represents rebellion, nonconformity, and individualism. Example brands include Harley-Davidson and Apple.
+6. The Magician: Represents transformation, imagination, and inspiration. Example brands include Disney and Apple.
+7. The Regular Guy/Girl: Represents being down-to-earth, dependable, and honest. Example brands include Home Depot and Levi's.
+8. The Lover: Represents intimacy, passion, and sensuality. Example brands include Victoria's Secret and Godiva.
+9. The Jester: Represents humor, playfulness, and enjoyment. Example brands include Old Spice and M&M's.
+10. The Caregiver: Represents compassion, nurturing, and empathy. Example brands include Johnson & Johnson and TOMS.
+11. The Creator: Represents innovation, imagination, and individuality. Example brands include LEGO and Apple.
+12. The Ruler: Represents power, authority, and control. Example brands include Rolex and Mercedes-Benz.
+
 ## The Sage Archetype and mywebclass.org
 mywebclass.org is a website that provides services, support, and resources for teachers and students to learn about the impact of AI in education. Given its purpose, the Sage archetype would be the best fit for mywebclass.org.
 
