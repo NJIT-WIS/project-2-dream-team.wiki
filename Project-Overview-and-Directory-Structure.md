@@ -1,3 +1,5 @@
+# Project Overview
+
 This Next.js project is a web application that includes reusable components, utility libraries, API routes, and test files. The following sections provide an overview of the project's directory structure and each directory's purpose.
 
 ## Components
@@ -104,4 +106,4 @@ This GitHub Wiki page provides an overview of the project's directory structure 
 19. utils: Utility functions for various purposes, such as formatDate.js, readingTime.js, sortByDate.js, and truncateString.js.
 
 ## Conclusion
-The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for your needs.
+The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for our needs.
