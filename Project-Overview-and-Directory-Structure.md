@@ -105,5 +105,38 @@ This GitHub Wiki page provides an overview of the project's directory structure 
 18. tests: Contains test files for the project, like page_titles.spec.js and pages.json.
 19. utils: Utility functions for various purposes, such as formatDate.js, readingTime.js, sortByDate.js, and truncateString.js.
 
+### Updated package.json file:
+
+* name: The name of the project, which is "qurno-nextjs".
+* author: The author of the project, which is "Platol".
+* description: A brief description of the project, "Packages For Qurno Next.js Template".
+* version: The version of the project, which is "2.2.0".
+* license: The license used for the project, which is "Themeforest Standard Licence".
+* private: Set to true to prevent the package from being accidentally published to npm.
+* scripts:
+* dev: Starts the development server using next dev.
+* build: Builds the application for production using next build.
+* start: Starts the production server using next start.
+* lint: Runs the linter using next lint.
+* cache-posts: Runs the cache-posts script using node scripts/cache-posts.js.
+* prepare: Installs Husky using husky install.
+* dependencies:
+* @popperjs/core: Popper.js, a positioning engine for tooltips and popovers.
+* @tabler/icons: A set of SVG icons from Tabler.
+* bootstrap: Bootstrap framework for building responsive websites.
+* gray-matter: A library for parsing front matter in files.
+* marked: A library for parsing and compiling Markdown.
+* next: The Next.js framework.
+* next-themes: A utility for managing themes in Next.js.
+* react: The React library for building user interfaces.
+* react-dom: The React DOM library for rendering React components in the browser.
+* sass: A preprocessor for compiling SCSS to CSS.
+* devDependencies:
+* eslint: A linter for JavaScript and TypeScript code.
+* eslint-config-next: ESLint configuration for Next.js.
+* husky: A tool for managing Git hooks.
+
+The updated package.json includes new dependencies and devDependencies to support the new template features and structure.
+
 ## Conclusion
 The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for our needs.
