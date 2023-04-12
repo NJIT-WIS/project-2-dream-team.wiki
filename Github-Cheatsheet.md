@@ -26,3 +26,7 @@ The git pull command fetches the latest changes from the remote repository and m
 Step4 : Use the "Version Control" tool window in PyCharm to view the changes made in a branch. (You will see Git in bottom of Pycharm as in below screenshot, click on it and you can easily navigate directly to changes
 ![Screenshot 2023-04-12 at 6 44 21 PM](https://user-images.githubusercontent.com/111255700/231602662-9ba35d42-c6b4-4896-b194-86450a17f480.png)
 
+Step5 : To open the changed file, click on Project explorer at the bottom rightmost where you can see the files changed. Right click on the file and Edit the source
+
+![Screenshot 2023-04-12 at 6 52 39 PM](https://user-images.githubusercontent.com/111255700/231603426-4b14b0f9-550d-413b-aa24-021c11a5150a.png)
+
