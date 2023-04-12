@@ -19,4 +19,6 @@ Step2 : Run "git checkout branchname
 `Switched to a new branch 'githubpagesfix'`
 
 
-Step3 :  
+Step3 :  If you have checked out the branch you want to work on, you can directly start making changes and testing them. However, if you want to ensure that you have the latest changes from the remote repository before you start working on the branch, you can run the git pull command.
+
+The git pull command fetches the latest changes from the remote repository and merges them into your local branch. This ensures that your local branch is up to date with the changes made in the remote repository.
