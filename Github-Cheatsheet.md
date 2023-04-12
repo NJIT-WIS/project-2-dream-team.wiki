@@ -30,3 +30,14 @@ Step5 : To open the changed file, click on Project explorer at the bottom rightm
 
 ![Screenshot 2023-04-12 at 6 52 39 PM](https://user-images.githubusercontent.com/111255700/231603426-4b14b0f9-550d-413b-aa24-021c11a5150a.png)
 
+Step6 : After change in the files at Pycharm, run below
+* git add
+* git commit -a -m "comments"
+* git push origin head
+
+Step7 : You can still find yourself as reviewer at Github and it will run all the checks as below (So, nothing breaks as reviewer changes)
+
+![Screenshot 2023-04-12 at 7 21 52 PM](https://user-images.githubusercontent.com/111255700/231607211-1bc521d0-a553-4bbe-8745-eeeda2d00650.png)
+
+
+
