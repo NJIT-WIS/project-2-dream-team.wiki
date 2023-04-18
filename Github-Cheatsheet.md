@@ -39,5 +39,20 @@ Step7 : You can still find yourself as reviewer at Github and it will run all th
 
 ![Screenshot 2023-04-12 at 7 21 52 PM](https://user-images.githubusercontent.com/111255700/231607211-1bc521d0-a553-4bbe-8745-eeeda2d00650.png)
 
+## Github hard reset
+* To perform a hard reset using the Pycharm terminal, you can follow these steps:
+
+* Open the terminal in Pycharm by clicking on the Terminal tab at the bottom of the screen.
+
+* Navigate to your project directory using the cd command.
+
+* Use the git log command to find the hash of the commit you want to reset to.
+
+* Use the git reset command with the --hard flag followed by the hash of the commit you want to reset to. For example:
+
+
+Copy code
+git reset --hard abcdefg
+
 
 
