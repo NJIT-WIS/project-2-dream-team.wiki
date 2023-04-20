@@ -40,6 +40,20 @@ function MyApp({ Component, pageProps }) {
 
 export default appWithTranslation(MyApp)
 
+Note - You can wrap your Next.js app with the appWithTranslation higher-order component in the _app.js file of your Next.js project. This file is located in the pages directory of your project.
+
+If you don't already have an _app.js file in your project, you can create one by creating a file named _app.js in the pages directory and adding the following content:
+
+import { appWithTranslation } from 'next-i18next'
+
+function MyApp(. { Component, pageProps }. ) {
+  return <  Component {. ...pageProps. } /. >
+}
+
+export default appWithTranslation(MyApp)
+
+This will wrap your Next.js app with the appWithTranslation higher-order component and enable the i18n functionality for your entire app.
+
 * Use the useTranslation hook from next-i18next to access the translations in your components:
 import { useTranslation } from 'next-i18next'
 
