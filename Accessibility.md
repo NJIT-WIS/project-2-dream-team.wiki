@@ -94,33 +94,33 @@ import { test, expect } from '@playwright/test'
 
 test.describe('Accessibility tests', () => {
 
-  test('Check homepage accessibility', async ({ page }) => {
+test('Check homepage accessibility', async ({ page }) => {
 
-    await page.goto('http://localhost:3000')
+await page.goto('http://localhost:3000')
 
-    await page.setViewportSize({ width: 1280, height: 800 })
+ await page.setViewportSize({ width: 1280, height: 800 })
 
 
-   ** // Check for the presence of the new aria-label attributes and other changes**
-    const menuButton = await page.$('[aria-label="Open Navigation Menu"]')
-    expect(menuButton).toBeTruthy()
+ ** // Check for the presence of the new aria-label attributes and other changes**
+ const menuButton = await page.$('[aria-label="Open Navigation Menu"]')
+ expect(menuButton).toBeTruthy()
 
-    const facebookLink = await page.$('[aria-label="Follow us on Facebook"]')
-    expect(facebookLink).toBeTruthy()
+ const facebookLink = await page.$('[aria-label="Follow us on Facebook"]')
+ expect(facebookLink).toBeTruthy()
 
-    const emailInput = await page.$('#email')
-    const ariaInvalid = await emailInput.getAttribute('aria-invalid')
-    expect(ariaInvalid).toBeFalsy()
+ const emailInput = await page.$('#email')
+ const ariaInvalid = await emailInput.getAttribute('aria-invalid')
+ expect(ariaInvalid).toBeFalsy()
 
-    const focusOutline = await page.evaluate(() => {
-      const link = document.querySelector('a')
-      const initialOutline = getComputedStyle(link).outline
+ const focusOutline = await page.evaluate(() => {
+ const link = document.querySelector('a')
+ const initialOutline = getComputedStyle(link).outline
 
-      link.focus()
-      const focusOutline = getComputedStyle(link).outline
+ link.focus()
+ const focusOutline = getComputedStyle(link).outline
 
-      link.blur()
-      return focusOutline !== initialOutline
+ link.blur()
+ return focusOutline !== initialOutline
     })
 
     expect(focusOutline).toBeTruthy()
