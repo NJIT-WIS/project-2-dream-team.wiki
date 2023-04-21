@@ -119,7 +119,7 @@ test.describe('Accessibility tests', () => {
 
 **Based on the accessibility tree provided by playwright test, it seems that most of the content is accessible. However, there are a few areas that can be improved:**
 
-* The 'Group' element with the name 'Menu Open' doesn't provide enough information about its purpose. Consider adding an aria-label or aria-labelledby attribute to clarify its function.
+* The 'Group' element with the name 'Menu Open' doesn't provide enough information about its purpose. Consider adding an aria-label or aria-labelled by attribute to clarify its function.
 
 * The images with a 'role' of 'image' have a 'name' attribute, which is good. However, ensure that these names provide a meaningful description of the image content.
 
@@ -138,32 +138,25 @@ Overall, the accessibility tree provides a good starting point to identify poten
 
 Find the element responsible for the 'Menu Open' group in your code. It's likely to be a button or a div. Add an aria-label attribute to make it more descriptive. For example:
 
-html
-
-<button aria-label="Open Navigation Menu">Menu Open</button>
+<  button aria-label="Open Navigation Menu">Menu Open< / button >
 
 2. **Improve image names:**
 
 For each image element in your code, ensure the alt attribute provides a meaningful description of the image content. For example:
 
-html
-
-<img src="path/to/image.jpg" alt="A group of students collaborating in a classroom" />
+<  img src="path/to/image.jpg" alt="A group of students collaborating in a classroom" /. >
 
 3. **Email textbox invalid attribute:**
 
 Find the email input field in your code and ensure it doesn't have an aria-invalid attribute set to 'true' by default. Instead, add validation logic to update the attribute based on user input. For example:
 
-html
-
-<input type="email" id="email" name="email" aria-describedby="emailError" />
-<span id="emailError" style="display:none;">Please enter a valid email address.</span>
+< input type="email" id="email" name="email" aria-describedby="emailError" / >
+< span id="emailError" style="display:none;">Please enter a valid email address.< / span >
 
 4. **Update the aria-invalid attribute in your validation script, like so:**
 
-javascript
 
-if (isEmailValid) {
+if ( isEmailValid ) {
   emailInput.setAttribute('aria-invalid', 'false');
   emailError.style.display = 'none';
 } else {
@@ -175,11 +168,9 @@ if (isEmailValid) {
 
 Find the social media links in your code and add aria-label attributes to make them more descriptive. For example:
 
-html
-
-<a href="https://www.facebook.com/your-page" aria-label="Follow us on Facebook">
-  <i class="fab fa-facebook"></i>
-</a>
+< a href="https://www.facebook.com/your-page" aria-label="Follow us on Facebook" >
+  < i class="fab fa-facebook" >< /i >
+< / a >
 
 Repeat this process for other social media links (e.g., 'twitter', 'instagram', etc.).
 
