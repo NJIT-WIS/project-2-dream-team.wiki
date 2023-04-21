@@ -43,7 +43,7 @@ To ensure accessibility, you may need to make changes to the following pages in 
 As you make these changes, remember to test your site's accessibility using automated tools, manual testing, and, if possible, by involving users with disabilities. This will help ensure that your site is accessible to a diverse range of users.
 
 ### Steps
-1. index.js : Starting with the index.js file is a good idea since it represents the homepage of your website, which is often the entry point for most visitors. Ensuring that your homepage is accessible sets a strong foundation for the rest of your site.
+1. **index.js **: Starting with the index.js file is a good idea since it represents the homepage of your website, which is often the entry point for most visitors. Ensuring that your homepage is accessible sets a strong foundation for the rest of your site.
 
 Since the index.js file imports and exports the BlogPagination component from ./page/[slug], it is essential to check the BlogPagination component for accessibility improvements. If the BlogPagination component is already following accessibility best practices, there might not be much to change in index.js.
 
@@ -59,7 +59,7 @@ Here are some general accessibility guidelines for the BlogPagination component:
 
 If you identify areas in the BlogPagination component that need improvement, make the necessary changes, and test the accessibility of the updated component. Since index.js uses the BlogPagination component, these changes will also improve the accessibility of your homepage.
 
-2. To check the BlogPagination component for accessibility based on the guidelines mentioned earlier, you can follow these steps:
+2.** To check the BlogPagination component for accessibility based on the guidelines mentioned earlier, you can follow these steps**:
 
 * Locate the component: First, locate the BlogPagination component file in your project. Based on your initial code snippet, it seems to be in ./pages/page/[slug].js.
 
@@ -75,7 +75,7 @@ If you identify areas in the BlogPagination component that need improvement, mak
 
 After identifying areas that need improvement, make the necessary changes to your BlogPagination component and re-test to ensure the accessibility issues have been addressed. This will help improve the accessibility of your website and provide a better user experience for all visitors.
 
-3. Based on the given code for [slug].js, it is not possible to determine if accessibility is fully met as the actual rendering of the components is not present in this file. However, there are a few components used in this file that you should review for accessibility:
+3. **Based on the given code for [slug].js**, it is not possible to determine if accessibility is fully met as the actual rendering of the components is not present in this file. However, there are a few components used in this file that you should review for accessibility:
 
 * Base: Make sure that the Base layout component uses appropriate semantic HTML tags and has a logical structure.
 
@@ -87,35 +87,53 @@ Since the actual rendering of these components is not present in this file, you 
 
 Additionally, you can use automated accessibility testing tools (e.g., Lighthouse) to scan your website once it's built, and manually test keyboard navigation and screen reader compatibility to ensure that your website is accessible to all users.
 
-4. Playwright Test:
+4. **Playwright Test:**
+
 import { test, expect } from '@playwright/test'
 
-// Define a reusable function for checking accessibility
-async function checkAccessibility (page, componentLabel) {
-  const snapshot = await page.accessibility.snapshot()
-  console.log(`Accessibility tree for ${componentLabel}:\n`, snapshot)
-
-  const violations = await page.accessibility.reportViolations()
-  if (violations.length > 0) {
-    console.log(`Accessibility violations for ${componentLabel}:\n`, violations)
-  }
-  expect(violations).toHaveLength(0)
-}
 
 test.describe('Accessibility tests', () => {
-  test.beforeEach(async ({ page }) => {
-    await page.goto('http://localhost:3000') // Replace this with the URL of your project
-  })
 
   test('Check homepage accessibility', async ({ page }) => {
-    await checkAccessibility(page, 'Homepage')
-  })
 
-  // Add other tests for different pages or components
+    await page.goto('http://localhost:3000')
+
+    await page.setViewportSize({ width: 1280, height: 800 })
+
+
+   ** // Check for the presence of the new aria-label attributes and other changes**
+    const menuButton = await page.$('[aria-label="Open Navigation Menu"]')
+    expect(menuButton).toBeTruthy()
+
+    const facebookLink = await page.$('[aria-label="Follow us on Facebook"]')
+    expect(facebookLink).toBeTruthy()
+
+    const emailInput = await page.$('#email')
+    const ariaInvalid = await emailInput.getAttribute('aria-invalid')
+    expect(ariaInvalid).toBeFalsy()
+
+    const focusOutline = await page.evaluate(() => {
+      const link = document.querySelector('a')
+      const initialOutline = getComputedStyle(link).outline
+
+      link.focus()
+      const focusOutline = getComputedStyle(link).outline
+
+      link.blur()
+      return focusOutline !== initialOutline
+    })
+
+    expect(focusOutline).toBeTruthy()
+
+    const snapshot = await page.accessibility.snapshot()
+    console.log('Accessibility tree for Homepage:', JSON.stringify(snapshot, null, 2))
+
+    await expect(page).toBeAccessible()
+  })
 })
 
 
-5. Accessibility Tree: 
+5. **Accessibility Tree**: 
 
 **Based on the accessibility tree provided by playwright test, it seems that most of the content is accessible. However, there are a few areas that can be improved:**
 
