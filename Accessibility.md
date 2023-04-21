@@ -10,9 +10,9 @@ ARIA attributes can be used in conjunction with other accessibility techniques l
 
 ARIA (Accessible Rich Internet Applications) attributes can be helpful in improving the accessibility of your Node.js project, especially when dealing with dynamic content and complex user interface components. However, it's essential to use ARIA attributes appropriately and only when necessary. Here are some best practices for using ARIA in your project:
 
-*     Use native HTML elements first: Always prefer using native HTML elements when possible, as they come with built-in accessibility features. Only use ARIA when native elements do not meet your requirements.
+* Use native HTML elements first: Always prefer using native HTML elements when possible, as they come with built-in accessibility features. Only use ARIA when native elements do not meet your requirements.
 
-*     ARIA roles: Assign ARIA roles to elements that do not have a native semantic meaning or when you need to change the default role of an element. This helps assistive technologies understand the purpose of each element.
+* ARIA roles: Assign ARIA roles to elements that do not have a native semantic meaning or when you need to change the default role of an element. This helps assistive technologies understand the purpose of each element.
 
 * ARIA states and properties: Use ARIA states and properties to provide additional information about an element's current state, such as whether it is expanded, selected, or disabled.
 
