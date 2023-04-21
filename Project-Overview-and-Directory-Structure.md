@@ -119,29 +119,49 @@ Note the change below after Template Pick from https://themeforest.net/
 This GitHub Wiki page provides an overview of the project's directory structure and its contents.
 
 ## Overview
-![Screenshot 2023-04-10 at 9 28 53 PM](https://user-images.githubusercontent.com/111255700/231031782-d15759e1-13fe-4b22-9fce-d70417cd6fb3.png)
+
 
 
 ## Directories and Files
-1. Documentation files: README.md, README.md 2, and Team productivity log.md.
-2. cache: Contains cached data, like data.js.
-3. components: Contains React components for various UI elements, such as headers, footers, banners, and more.
-4. config: Configuration files for the site, like contactForm.json, menus.json, site.config.json, and subscription.json.
-5. content: Markdown files for the site's content, including pages and blog posts. This directory has subdirectories for author and blog and additional pages like archive.md, elements.md, and privacy.md.
-6. jsconfig.json: Provides information about the JavaScript project to the IDE or editor.
-7. libs: Utility functions for fetching content, like getAuthors.js, getPosts.js, and getSinglePage.js.
-8. next.config.js: Configuration file for the Next.js framework.
-9. node_modules: Contains dependencies installed from npm or yarn.
-10. package-lock.json and package.json: Files for managing the project's dependencies and scripts.
-11. pages: Contains the actual pages of the website, built using Next.js. The new structure adds more pages like home-02.js, home-03.js, and privacy.js, as well as subdirectories for author, blog, categories, and tags.
-12. playwright.config.js: Configuration file for Playwright testing.
-13. pnpm-lock.yaml: Lock file for managing dependencies with pnpm (alternative to npm or yarn).
-14. public: Contains static assets like images and JavaScript files.
-15. reports: Contains test reports for various devices and browsers.
-16. scripts: Contains utility scripts, like cache-posts.js.
-17. styles: Contains SCSS stylesheets for the site's design, including a new globals.scss file.
-18. tests: Contains test files for the project, like page_titles.spec.js and pages.json.
-19. utils: Utility functions for various purposes, such as formatDate.js, readingTime.js, sortByDate.js, and truncateString.js.
+    * README.md: This file contains the documentation for the project, which usually includes an introduction, setup instructions, and usage guidelines.
+
+*     Team productivity log.md: This file likely contains notes or logs related to the team's productivity, such as completed tasks, issues encountered, and resolutions.
+
+*     cache: This directory contains cached data, which can improve the performance of the application.
+
+*     config: This directory contains various configuration files, such as settings for menus, social media integration, and themes.
+
+*     content: This directory contains the content of the website in Markdown format, including posts, pages, and author information.
+
+*     context: This directory contains state management-related code, possibly using React Context API.
+
+*     jsconfig.json: This file contains settings for JavaScript code, such as module resolution and type checking.
+
+*     json: This directory contains JSON files, which may be generated from the Markdown content files.
+
+*     layouts: This directory contains the layout components for the application, including pages, components, partials, and shortcodes. These components define the structure and style of the website.
+
+*     lib: This directory contains utility functions and libraries used throughout the application, such as parsers, generators, and other helper functions.
+
+*     next.config.js: This file contains the configuration for the Next.js framework.
+
+*     package-lock.json and package.json: These files contain the project's dependencies and metadata.
+
+*     pages: This directory contains the main pages of the application, including dynamic routes for authors, categories, tags, and slugs.
+
+*     playwright.config.js: This file contains the configuration for Playwright, which is a browser automation library often used for testing.
+
+*     postcss.config.js: This file contains the configuration for PostCSS, a tool for transforming CSS.
+
+*     public: This directory contains public assets, such as images and the robots.txt file.
+
+*     scripts: This directory contains scripts used for tasks like caching posts.
+
+*     styles: This directory contains the SCSS style files for the application, including base styles, components, and utilities.
+
+*     tailwind.config.js: This file contains the configuration for Tailwind CSS, a utility-first CSS framework.
+
+*     tests: This directory contains test files for various aspects of the application, such as page titles, descriptions, and Open Graph metadata.
 
 ## Conclusion
 The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for our needs.
