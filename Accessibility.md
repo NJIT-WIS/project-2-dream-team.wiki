@@ -41,3 +41,7 @@ To ensure accessibility, you may need to make changes to the following pages in 
 * authors/index.js, categories/index.js, index.js, search.js, tags/index.js: For these index pages, make sure that lists of posts and other content are marked up using semantic HTML, including appropriate heading levels and list structures. Ensure keyboard navigation, color contrast, and other accessibility best practices are followed.
 
 As you make these changes, remember to test your site's accessibility using automated tools, manual testing, and, if possible, by involving users with disabilities. This will help ensure that your site is accessible to a diverse range of users.
+
+### Steps
+1. index.js : Starting with the index.js file is a good idea since it represents the homepage of your website, which is often the entry point for most visitors. Ensuring that your homepage is accessible sets a strong foundation for the rest of your site.
+
