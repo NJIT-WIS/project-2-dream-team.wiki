@@ -86,3 +86,411 @@ After identifying areas that need improvement, make the necessary changes to you
 Since the actual rendering of these components is not present in this file, you should review the corresponding component files (Base, Posts, and Pagination) for accessibility improvements.
 
 Additionally, you can use automated accessibility testing tools (e.g., Lighthouse) to scan your website once it's built, and manually test keyboard navigation and screen reader compatibility to ensure that your website is accessible to all users.
+
+4. Playwright Test:
+import { test, expect } from '@playwright/test'
+
+// Define a reusable function for checking accessibility
+async function checkAccessibility (page, componentLabel) {
+  const snapshot = await page.accessibility.snapshot()
+  console.log(`Accessibility tree for ${componentLabel}:\n`, snapshot)
+
+  const violations = await page.accessibility.reportViolations()
+  if (violations.length > 0) {
+    console.log(`Accessibility violations for ${componentLabel}:\n`, violations)
+  }
+  expect(violations).toHaveLength(0)
+}
+
+test.describe('Accessibility tests', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.goto('http://localhost:3000') // Replace this with the URL of your project
+  })
+
+  test('Check homepage accessibility', async ({ page }) => {
+    await checkAccessibility(page, 'Homepage')
+  })
+
+  // Add other tests for different pages or components
+})
+
+
+5. Accessibility Tree: 
+
+Accessibility tree for Homepage:
+ {
+  role: 'WebArea',
+  name: 'MyWebClass | Revolutionize Education',
+  children: [
+    {
+      role: 'link',
+      name: 'MyWebClass | Revolutionize Education',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'Group',
+      name: 'Menu Open',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Revolutionize Education',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Empower Your Classroom with Easy Daily Management!',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'image',
+      name: 'The Future of Learning: How AI-Enhanced Agile and Lean Approaches are Reshaping Education',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Mark Dinn Mark Dinn',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'text',
+      name: '20 Apr 2023',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: '▣ Education',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'link',
+      name: 'The Future of Learning: How AI-Enhanced Agile and Lean Approaches are Reshaping Education',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'The field of education has undergone significant changes over the past few years, thanks in large part to advances in technology. With the advent of artificial intelligence (AI), there has been a gro',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: '...',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'image',
+      name: 'How AI-Enhanced Agile and Lean Approaches are Enhancing Learning Outcomes in the New Era of Education',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'John Doe John Doe',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'text',
+      name: '17 Apr 2023',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: '▣ Education',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'link',
+      name: 'How AI-Enhanced Agile and Lean Approaches are Enhancing Learning Outcomes in the New Era of Education',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Create an enclosed quotation about this article of a statement of agreements: The field of education has been constantly evolving with technological advancements over the years. With the introductio',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: '...',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'image',
+      name: 'What you need to know about Photography',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Mark Dinn Mark Dinn',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'text',
+      name: '02 Apr 2022',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: '▣ Art',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'link',
+      name: 'What you need to know about Photography',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Nemo vel ad consectetur namut rutrum ex, venenatis sollicitudin urna. Aliquam erat volutpat. Integer eu ipsum sem. Ut bibendum lacus vestibulum maximus suscipit. Quisque vitae nibh iaculis neque blan',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: '...',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Previous',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: '1',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: '2',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: '3',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Next',
+      children: [Array],
+      value: undefined,
+      checked: undefined,
+      pressed: undefined
+    },
+    {
+      role: 'link',
+      name: 'About',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Contact',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Elements',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'Privacy Policy',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Email',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'textbox',
+      name: 'Email',
+      roledescription: 'email field',
+      required: true,
+      invalid: 'true',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'button',
+      name: 'Subscribe',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'facebook',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'twitter',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'instagram',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'youtube',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'linkedin',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'Copyright © 2022 a theme by ',
+      value: undefined,
+      checked: undefined,
+      pressed: undefined,
+      children: undefined
+    },
+    {
+      role: 'link',
+      name: 'themefisher',
+      value: undefined,
+      checked: undefined,
+  ✘  3 [Mobile iPhone 12] › accessibility.spec.js:20:7 › Accessibility tests › Check homepage accessibility (2.7s)
+      children: undefined
+    },
+    {
+      role: 'text',
+      name: 'ALL',
+
+**Based on the accessibility tree you provided, it seems that most of the content is accessible. However, there are a few areas that can be improved:**
+
+   *  The 'Group' element with the name 'Menu Open' doesn't provide enough information about its purpose. Consider adding an aria-label or aria-labelledby attribute to clarify its function.
+
+* The images with a 'role' of 'image' have a 'name' attribute, which is good. However, ensure that these names provide a meaningful description of the image content.
+
+* The 'textbox' element with the name 'Email' has an 'invalid' attribute set to 'true'. This might indicate that the input field is marked as invalid by default, which could be confusing to users. Consider setting the 'invalid' attribute to 'false' initially and updating it based on user input.
+
+* The links with social media names (e.g., 'facebook', 'twitter', 'instagram', etc.) should have more descriptive names to indicate their purpose. For example, instead of just 'facebook', use 'Follow us on Facebook'. You can achieve this by adding an aria-label attribute to each link.
+
+*  Ensure that all interactive elements, such as links and buttons, have visible focus indicators to help keyboard users navigate through the page.
+
+Overall, the accessibility tree provides a good starting point to identify potential issues. However, it's essential to manually check the code and test the user experience with various assistive technologies, such as screen readers, to ensure that the website is fully accessible.
