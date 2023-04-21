@@ -26,7 +26,7 @@ Remember that ARIA should be used as a supplement to enhance accessibility when 
 
 By including ARIA attributes in your components, you can help make your Next.js application more accessible to users with disabilities.
 
-## Changes
+## Research on existing pages
 
 To ensure accessibility, you may need to make changes to the following pages in your Next.js project:
 
@@ -130,3 +130,69 @@ test.describe('Accessibility tests', () => {
 * Ensure that all interactive elements, such as links and buttons, have visible focus indicators to help keyboard users navigate through the page.
 
 Overall, the accessibility tree provides a good starting point to identify potential issues. However, it's essential to manually check the code and test the user experience with various assistive technologies, such as screen readers, to ensure that the website is fully accessible.
+
+## Recommended Changes : 
+
+
+1. **Menu Open Group element improvement:**
+
+Find the element responsible for the 'Menu Open' group in your code. It's likely to be a button or a div. Add an aria-label attribute to make it more descriptive. For example:
+
+html
+
+<button aria-label="Open Navigation Menu">Menu Open</button>
+
+2. **Improve image names:**
+
+For each image element in your code, ensure the alt attribute provides a meaningful description of the image content. For example:
+
+html
+
+<img src="path/to/image.jpg" alt="A group of students collaborating in a classroom" />
+
+3. **Email textbox invalid attribute:**
+
+Find the email input field in your code and ensure it doesn't have an aria-invalid attribute set to 'true' by default. Instead, add validation logic to update the attribute based on user input. For example:
+
+html
+
+<input type="email" id="email" name="email" aria-describedby="emailError" />
+<span id="emailError" style="display:none;">Please enter a valid email address.</span>
+
+4. **Update the aria-invalid attribute in your validation script, like so:**
+
+javascript
+
+if (isEmailValid) {
+  emailInput.setAttribute('aria-invalid', 'false');
+  emailError.style.display = 'none';
+} else {
+  emailInput.setAttribute('aria-invalid', 'true');
+  emailError.style.display = 'block';
+}
+
+5. **Make social media links more descriptive:**
+
+Find the social media links in your code and add aria-label attributes to make them more descriptive. For example:
+
+html
+
+<a href="https://www.facebook.com/your-page" aria-label="Follow us on Facebook">
+  <i class="fab fa-facebook"></i>
+</a>
+
+Repeat this process for other social media links (e.g., 'twitter', 'instagram', etc.).
+
+6. **Add visible focus indicators:**
+
+Ensure that all interactive elements have visible focus indicators. This is usually done using CSS. For example, you can add a focus style to all links and buttons:
+
+
+a:focus,
+button:focus {
+  outline: 2px solid #007ACC;
+}
+
+7. **Adjust the styling as needed to match your website's design.**
+
+After making these changes, re-run your accessibility tests and manually verify the site's usability with assistive technologies such as screen readers. Don't forget to test keyboard navigation to ensure a smooth experience for all users.
