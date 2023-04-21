@@ -25,3 +25,19 @@ ARIA (Accessible Rich Internet Applications) attributes can be helpful in improv
 Remember that ARIA should be used as a supplement to enhance accessibility when native HTML elements are insufficient. Ensure you follow best practices and test your site's accessibility to make it more inclusive for users with disabilities.
 
 By including ARIA attributes in your components, you can help make your Next.js application more accessible to users with disabilities.
+
+## Changes
+
+To ensure accessibility, you may need to make changes to the following pages in your Next.js project:
+
+    * 404.js: Ensure that the error message is clear and provides guidance on what the user should do next. Use semantic HTML and appropriate heading levels.
+
+* [regular].js, authors/[single].js, categories/[category].js, page/[slug].js, tags/[tag].js: For these dynamic pages, make sure all content uses semantic HTML, has proper color contrast, and provides descriptive alt text for images. Ensure that all interactive elements are keyboard accessible and have meaningful link text.
+
+* _app.js: Since this file wraps around all pages, you may want to add a consistent skip navigation link here, allowing keyboard users to bypass repetitive navigation elements.
+
+* _document.js: In this file, ensure that the language attribute is set on the <html> element. This helps screen readers to interpret the content correctly.
+
+*  authors/index.js, categories/index.js, index.js, search.js, tags/index.js: For these index pages, make sure that lists of posts and other content are marked up using semantic HTML, including appropriate heading levels and list structures. Ensure keyboard navigation, color contrast, and other accessibility best practices are followed.
+
+As you make these changes, remember to test your site's accessibility using automated tools, manual testing, and, if possible, by involving users with disabilities. This will help ensure that your site is accessible to a diverse range of users.
