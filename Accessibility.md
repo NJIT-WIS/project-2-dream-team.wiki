@@ -49,12 +49,12 @@ Since the index.js file imports and exports the BlogPagination component from ./
 
 Here are some general accessibility guidelines for the BlogPagination component:
 
-*     Make sure the component uses semantic HTML tags, such as <header>, <nav>, <main>, <aside>, <section>, and <footer>.
-*     Ensure a logical heading structure (h1, h2, h3, etc.) to help users navigate the content.
-*     Verify that all interactive elements are accessible using the keyboard, including menus, links, and buttons.
-*     Check the color contrast between text and background elements to ensure readability.
-*     Provide descriptive alternative text for images to help screen readers convey their content.
-*     Use meaningful and descriptive link text instead of generic phrases like "click here."
-*     Use ARIA attributes when necessary to improve accessibility, particularly for dynamic content and complex user interface components.
+* Make sure the component uses semantic HTML tags, such as <header>, <nav>, <main>, <aside>, <section>, and <footer>.
+* Ensure a logical heading structure (h1, h2, h3, etc.) to help users navigate the content.
+* Verify that all interactive elements are accessible using the keyboard, including menus, links, and buttons.
+* Check the color contrast between text and background elements to ensure readability.
+* Provide descriptive alternative text for images to help screen readers convey their content.
+* Use meaningful and descriptive link text instead of generic phrases like "click here."
+* Use ARIA attributes when necessary to improve accessibility, particularly for dynamic content and complex user interface components.
 
 If you identify areas in the BlogPagination component that need improvement, make the necessary changes, and test the accessibility of the updated component. Since index.js uses the BlogPagination component, these changes will also improve the accessibility of your homepage.
