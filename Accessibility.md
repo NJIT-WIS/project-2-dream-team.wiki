@@ -45,3 +45,16 @@ As you make these changes, remember to test your site's accessibility using auto
 ### Steps
 1. index.js : Starting with the index.js file is a good idea since it represents the homepage of your website, which is often the entry point for most visitors. Ensuring that your homepage is accessible sets a strong foundation for the rest of your site.
 
+Since the index.js file imports and exports the BlogPagination component from ./page/[slug], it is essential to check the BlogPagination component for accessibility improvements. If the BlogPagination component is already following accessibility best practices, there might not be much to change in index.js.
+
+Here are some general accessibility guidelines for the BlogPagination component:
+
+*     Make sure the component uses semantic HTML tags, such as <header>, <nav>, <main>, <aside>, <section>, and <footer>.
+*     Ensure a logical heading structure (h1, h2, h3, etc.) to help users navigate the content.
+*     Verify that all interactive elements are accessible using the keyboard, including menus, links, and buttons.
+*     Check the color contrast between text and background elements to ensure readability.
+*     Provide descriptive alternative text for images to help screen readers convey their content.
+*     Use meaningful and descriptive link text instead of generic phrases like "click here."
+*     Use ARIA attributes when necessary to improve accessibility, particularly for dynamic content and complex user interface components.
+
+If you identify areas in the BlogPagination component that need improvement, make the necessary changes, and test the accessibility of the updated component. Since index.js uses the BlogPagination component, these changes will also improve the accessibility of your homepage.
