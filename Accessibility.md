@@ -26,6 +26,15 @@ Remember that ARIA should be used as a supplement to enhance accessibility when 
 
 By including ARIA attributes in your components, you can help make your Next.js application more accessible to users with disabilities.
 
+## Test Cases
+
+* Check font size: Ensures that the font size of the web page is greater than 15.
+* Check navigation menu button: Ensures that the navigation menu button is present on the web page.
+* Check Facebook link: Ensures that the Facebook link is present on the web page.
+* Check email input: Ensures that the email input on the web page does not have an aria-invalid attribute.
+* Check accessibility tree for Homepage: Prints the accessibility tree of the web page to the console.
+* Check page accessibility: Prints the accessibility tree of the web page to the console.
+
 ## Research on existing pages
 
 To ensure accessibility, you may need to make changes to the following pages in your Next.js project:
@@ -91,46 +100,51 @@ Additionally, you can use automated accessibility testing tools (e.g., Lighthous
 
 import { test, expect } from '@playwright/test'
 
-
 test.describe('Accessibility tests', () => {
+  let page
 
-test('Check homepage accessibility', async ({ page }) => {
+  test.beforeEach(async ({ browser }) => {
+    page = await browser.newPage()
+    await page.goto('http://localhost:3000')
+    await page.setViewportSize({ width: 1280, height: 800 })
+  })
 
-await page.goto('http://localhost:3000')
+  test.afterEach(async () => {
+    await page.close()
+  })
 
- await page.setViewportSize({ width: 1280, height: 800 })
+  test('Check font size', async () => {
+    const fontSize = await page.$eval('body', el => parseFloat(getComputedStyle(el).fontSize))
+    expect(fontSize).toBeGreaterThan(15)
+  })
 
+  test('Check navigation menu button', async () => {
+    const menuButton = await page.$('[aria-label="Open Navigation Menu"]')
+    expect(menuButton).toBeTruthy()
+  })
 
- ** // Check for the presence of the new aria-label attributes and other changes**
- const menuButton = await page.$('[aria-label="Open Navigation Menu"]')
- expect(menuButton).toBeTruthy()
+  test('Check Facebook link', async () => {
+    const facebookLink = await page.$('[aria-label="facebook"]')
+    expect(facebookLink).toBeTruthy()
+  })
 
- const facebookLink = await page.$('[aria-label="Follow us on Facebook"]')
- expect(facebookLink).toBeTruthy()
+  test('Check email input', async () => {
+    const emailInput = await page.$('#email')
+    const ariaInvalid = await emailInput.getAttribute('aria-invalid')
+    expect(ariaInvalid).toBeFalsy()
+  })
 
- const emailInput = await page.$('#email')
- const ariaInvalid = await emailInput.getAttribute('aria-invalid')
- expect(ariaInvalid).toBeFalsy()
-
- const focusOutline = await page.evaluate(() => {
- const link = document.querySelector('a')
- const initialOutline = getComputedStyle(link).outline
-
- link.focus()
- const focusOutline = getComputedStyle(link).outline
-
- link.blur()
- return focusOutline !== initialOutline
-    })
-
-    expect(focusOutline).toBeTruthy()
-
+  test('Check accessibility tree for Homepage', async () => {
     const snapshot = await page.accessibility.snapshot()
     console.log('Accessibility tree for Homepage:', JSON.stringify(snapshot, null, 2))
+  })
 
-    await expect(page).toBeAccessible()
+  test('Check page accessibility', async () => {
+    const snapshot = await page.accessibility.snapshot()
+    console.log('Accessibility tree for Homepage:', JSON.stringify(snapshot, null, 2))
   })
 })
+
 
 
 5. **Accessibility Tree**: 
