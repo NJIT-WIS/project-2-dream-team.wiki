@@ -20,10 +20,23 @@ The node_modules directory contains all third-party packages and their dependenc
 ## Pages
 The pages directory contains the actual pages of the Next.js application. Each JavaScript file in this directory corresponds to a route in the application. Next.js uses file-based routing, so the file structure determines the available routes.
 
-_app.js: A custom App component wrapping all pages in the application. Use this file to include global styles, shared layout components, or global state providers.
-index.js: The default homepage of the application, corresponding to the / route.
-api: A directory for creating API routes in the Next.js application. Files within this directory are treated as API endpoints instead of pages.
-posts: A directory containing pages related to blog posts, which may include dynamic routes.
+In the Pages directory, there are multiple files and subdirectories. Below is the explain the purpose of each file and their respective code:
+
+1. **index.js**
+This file defines the HomePage component, which serves as the main page of the application. It imports the Header and Footer components, and renders them alongside the content of the home page, including headings, paragraphs, images, and buttons that link to the "Blogs" and "About" pages.
+**index.js: The default homepage of the application, corresponding to the / route.**
+
+2. **[regular].js**
+This file defines the RegularPages component, which is responsible for rendering different types of pages based on their layout. It imports various layout components, such as NotFound, About, Base, Contact, Default, and PostSingle. Depending on the layout specified in the front matter of the Markdown file, the RegularPages component renders the appropriate layout. The getStaticPaths and getStaticProps functions are used to generate the paths for all regular pages and fetch their respective data.
+
+3. **blog.js**
+This file imports the BlogPagination component and the getStaticProps function from the [slug].js file located inside the "page" subdirectory. It also imports the Footer component. The BlogPagination component is exported as the default export, along with the getStaticProps function.
+
+4. **Page Subdirectory and [slug].js inside it**
+This file defines the BlogPagination component, which is responsible for rendering paginated blog posts. It imports components such as Pagination, Base, and Posts. The component takes the posts, authors, currentPage, and pagination properties as input and displays a list of paginated blog posts. The getStaticPaths function generates the paths for all paginated blog pages, while the getStaticProps function fetches the data for each page, including the posts, authors, and pagination settings.
+
+5. **_app.js**: A custom App component wrapping all pages in the application. Use this file to include global styles, shared layout components, or global state providers.
+
 
 ## Public
 The public directory contains static assets like images, favicons, or other files that are served directly by the Next.js server.
