@@ -57,51 +57,51 @@ A JSON file defining the project's metadata, dependencies, and scripts.
 This JSON file is a package.json file, which is an essential part of any Node.js project. It contains metadata about the project, scripts, dependencies, and development dependencies. Let's break down the different sections:
 
 Metadata: These fields provide general information about the project.
-*         name: The name of the project, which is "bookworm-light-nextjs" in this case.
-*         author: The author of the project, which is "Themefisher."
-*         version: The current version of the project, which is "2.0.0."
-*         private: Indicates whether the project is private or not. It's set to false, which means it's not private.
-*         license: The license under which the project is distributed, which is the MIT license in this case.
+* name: The name of the project, which is "bookworm-light-nextjs" in this case.
+* author: The author of the project, which is "Themefisher."
+* version: The current version of the project, which is "2.0.0."
+* private: Indicates whether the project is private or not. It's set to false, which means it's not private.
+* license: The license under which the project is distributed, which is the MIT license in this case.
 
 Scripts: These are commands that can be run via the terminal to perform specific tasks.
-*         dev: Generates JSON files and starts the Next.js development server.
-*         build: Generates JSON files and builds the application for production.
-*         export: Builds and exports the application as static files.
-*         cache-posts: Executes the cache-posts.js script to cache posts.
-*         lint: Runs the Next.js linter.
-*         start: Starts the Next.js production server.
-*         prepare: Installs husky, a Git hooks tool.
-*         test: Runs tests using Playwright.
+* dev: Generates JSON files and starts the Next.js development server.
+* build: Generates JSON files and builds the application for production.
+* export: Builds and exports the application as static files.
+* cache-posts: Executes the cache-posts.js script to cache posts.
+* lint: Runs the Next.js linter.
+* start: Starts the Next.js production server.
+* prepare: Installs husky, a Git hooks tool.
+* test: Runs tests using Playwright.
 
 Dependencies: These are the packages required for the application to function properly.
-*         fs: A package to use the file system module in a secure way.
-*         github-slugger: A package to generate URL-friendly slugs from strings.
-*         globby: A package for working with file paths and glob patterns.
-*         gray-matter: A package for parsing front matter from files.
-*         marked: A package for parsing and compiling Markdown content.
-*         next: The Next.js framework.
-*         next-mdx-remote: A package for rendering MDX content in Next.js.
-*         react: The React JavaScript library.
-*         react-dom: The package that serves as the entry point for the DOM-related rendering paths in React.
-*         react-gtm-module: A package for integrating Google Tag Manager in React applications.
-*         react-icons: A package for using various icon sets in React applications.
-*         rehype-slug: A package for adding slugs to headings in HTML.
-*         remark-gfm: A package for parsing GitHub Flavored Markdown.
+* fs: A package to use the file system module in a secure way.
+* github-slugger: A package to generate URL-friendly slugs from strings.
+* globby: A package for working with file paths and glob patterns.
+* gray-matter: A package for parsing front matter from files.
+* marked: A package for parsing and compiling Markdown content.
+* next: The Next.js framework.
+* next-mdx-remote: A package for rendering MDX content in Next.js.
+* react: The React JavaScript library.
+* react-dom: The package that serves as the entry point for the DOM-related rendering paths in React.
+* react-gtm-module: A package for integrating Google Tag Manager in React applications.
+* react-icons: A package for using various icon sets in React applications.
+* rehype-slug: A package for adding slugs to headings in HTML.
+* remark-gfm: A package for parsing GitHub Flavored Markdown.
 
 devDependencies: These are the packages required for development purposes but not needed in production.
-*         @playwright/test: A package for running Playwright tests.
-*         @tailwindcss/forms: A plugin for styling forms with Tailwind CSS.
-*         @tailwindcss/typography: A plugin for styling typography with Tailwind CSS.
-*         autoprefixer: A package for automatically adding vendor prefixes to CSS.
-*         date-fns: A package for working with dates in JavaScript.
-*         date-fns-tz: A package for working with dates and time zones in JavaScript.
-*         dotenv: A package for loading environment variables from a .env file.
-*         eslint: A package for linting JavaScript code.
-*         eslint-config-next: The Next.js-specific ESLint configuration.
-*         husky: A package for managing Git hooks.
-*         jshint: A package for linting and reporting problems in JavaScript code.
-*         playwright: A package for browser automation and testing.
-*         postcss: A package
+* @playwright/test: A package for running Playwright tests.
+* @tailwindcss/forms: A plugin for styling forms with Tailwind CSS.
+* @tailwindcss/typography: A plugin for styling typography with Tailwind CSS.
+* autoprefixer: A package for automatically adding vendor prefixes to CSS.
+* date-fns: A package for working with dates in JavaScript.
+* date-fns-tz: A package for working with dates and time zones in JavaScript.
+* dotenv: A package for loading environment variables from a .env file.
+* eslint: A package for linting JavaScript code.
+* eslint-config-next: The Next.js-specific ESLint configuration.
+* husky: A package for managing Git hooks.
+* jshint: A package for linting and reporting problems in JavaScript code.
+* playwright: A package for browser automation and testing.
+* postcss: A package
 
 ### package-lock.json: 
 A JSON file generated by npm containing the exact version and dependency tree of installed packages. Commit this file to version control to ensure consistent dependency installation.
@@ -123,45 +123,45 @@ This GitHub Wiki page provides an overview of the project's directory structure 
 
 
 ## Directories and Files
-    * README.md: This file contains the documentation for the project, which usually includes an introduction, setup instructions, and usage guidelines.
+* README.md: This file contains the documentation for the project, which usually includes an introduction, setup instructions, and usage guidelines.
 
-*     Team productivity log.md: This file likely contains notes or logs related to the team's productivity, such as completed tasks, issues encountered, and resolutions.
+*Team productivity log.md: This file likely contains notes or logs related to the team's productivity, such as completed tasks, issues encountered, and resolutions.
 
-*     cache: This directory contains cached data, which can improve the performance of the application.
+*cache: This directory contains cached data, which can improve the performance of the application.
 
-*     config: This directory contains various configuration files, such as settings for menus, social media integration, and themes.
+*config: This directory contains various configuration files, such as settings for menus, social media integration, and themes.
 
-*     content: This directory contains the content of the website in Markdown format, including posts, pages, and author information.
+*content: This directory contains the content of the website in Markdown format, including posts, pages, and author information.
 
-*     context: This directory contains state management-related code, possibly using React Context API.
+*context: This directory contains state management-related code, possibly using React Context API.
 
-*     jsconfig.json: This file contains settings for JavaScript code, such as module resolution and type checking.
+*jsconfig.json: This file contains settings for JavaScript code, such as module resolution and type checking.
 
-*     json: This directory contains JSON files, which may be generated from the Markdown content files.
+*json: This directory contains JSON files, which may be generated from the Markdown content files.
 
-*     layouts: This directory contains the layout components for the application, including pages, components, partials, and shortcodes. These components define the structure and style of the website.
+*layouts: This directory contains the layout components for the application, including pages, components, partials, and shortcodes. These components define the structure and style of the website.
 
-*     lib: This directory contains utility functions and libraries used throughout the application, such as parsers, generators, and other helper functions.
+* lib: This directory contains utility functions and libraries used throughout the application, such as parsers, generators, and other helper functions.
 
-*     next.config.js: This file contains the configuration for the Next.js framework.
+* next.config.js: This file contains the configuration for the Next.js framework.
 
-*     package-lock.json and package.json: These files contain the project's dependencies and metadata.
+* package-lock.json and package.json: These files contain the project's dependencies and metadata.
 
-*     pages: This directory contains the main pages of the application, including dynamic routes for authors, categories, tags, and slugs.
+* pages: This directory contains the main pages of the application, including dynamic routes for authors, categories, tags, and slugs.
 
-*     playwright.config.js: This file contains the configuration for Playwright, which is a browser automation library often used for testing.
+* playwright.config.js: This file contains the configuration for Playwright, which is a browser automation library often used for testing.
 
-*     postcss.config.js: This file contains the configuration for PostCSS, a tool for transforming CSS.
+* postcss.config.js: This file contains the configuration for PostCSS, a tool for transforming CSS.
 
-*     public: This directory contains public assets, such as images and the robots.txt file.
+* public: This directory contains public assets, such as images and the robots.txt file.
 
-*     scripts: This directory contains scripts used for tasks like caching posts.
+* scripts: This directory contains scripts used for tasks like caching posts.
 
-*     styles: This directory contains the SCSS style files for the application, including base styles, components, and utilities.
+* styles: This directory contains the SCSS style files for the application, including base styles, components, and utilities.
 
-*     tailwind.config.js: This file contains the configuration for Tailwind CSS, a utility-first CSS framework.
+* tailwind.config.js: This file contains the configuration for Tailwind CSS, a utility-first CSS framework.
 
-*     tests: This directory contains test files for various aspects of the application, such as page titles, descriptions, and Open Graph metadata.
+* tests: This directory contains test files for various aspects of the application, such as page titles, descriptions, and Open Graph metadata.
 
 ## Conclusion
 The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for our needs.
