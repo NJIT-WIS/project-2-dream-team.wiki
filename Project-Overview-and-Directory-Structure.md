@@ -35,7 +35,17 @@ This file imports the BlogPagination component and the getStaticProps function f
 4. **Page Subdirectory and [slug].js inside it**
 This file defines the BlogPagination component, which is responsible for rendering paginated blog posts. It imports components such as Pagination, Base, and Posts. The component takes the posts, authors, currentPage, and pagination properties as input and displays a list of paginated blog posts. The getStaticPaths function generates the paths for all paginated blog pages, while the getStaticProps function fetches the data for each page, including the posts, authors, and pagination settings.
 
-5. **_app.js**: A custom App component wrapping all pages in the application. Use this file to include global styles, shared layout components, or global state providers.
+5. **_app.js**
+This file defines the App component, which is the top-level component in a Next.js application. It imports styles, theme settings, and configurations, and wraps the main application component with the JsonContext. It also sets up Google Fonts, Google Tag Manager, and some metadata for the application. The main component (Component) is rendered with its respective pageProps.
+
+6. **_document.js**
+This file customizes the default server-rendered HTML document structure. It defines the Document component, which sets up the Html, Head, and Body structure for the entire application. It includes favicon, theme meta tags, and other configurations from the config object.
+
+7. **404.js**
+This file defines the NotFound page component, which renders a custom 404 error page when a user navigates to a non-existent route. The getStaticProps function fetches data for the NotFound page.
+
+8. **search.js**
+This file defines the SearchPage component, which is responsible for rendering search results based on a user's query. It imports necessary components and functions to filter and display the search results. The component fetches the search keyword from the router's query object and filters the posts based on various criteria, such as title, categories, tags, and content. The getStaticProps function fetches the authors' data, which is passed as a prop to the SearchPage component.
 
 
 ## Public
