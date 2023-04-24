@@ -186,5 +186,19 @@ This GitHub Wiki page provides an overview of the project's directory structure 
 
 * tests: This directory contains test files for various aspects of the application, such as page titles, descriptions, and Open Graph metadata.
 
+1. **pages.json**: 
+
+**It is a configuration file that contains metadata for each of the pages on your website.** This metadata is used to provide descriptive information about the pages, which can be helpful for various purposes, such as SEO, social media sharing, and testing.
+
+Here's a breakdown of the properties in the pages.json file:
+
+* **path**: The URL path of the page on your website.
+* **title**: The title of the page, usually displayed in the browser's title bar or tab.
+* **description**: A brief description of the page's content, often used by search engines for displaying search results.
+* **ogTitle**: Open Graph title, used by social media platforms when displaying shared content from your website.
+* **ogDescription**: Open Graph description, used by social media platforms when displaying shared content from your website.
+
+In pages.json file, there are six objects in the pages array, each representing a different page on the website. Each object contains the properties mentioned above.
+
 ## Conclusion
 The new template and directory structure provide an organized way to manage our project's content, components, styles, and configurations. It also includes additional pages and features, making it more robust and versatile for our needs.
