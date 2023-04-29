@@ -95,3 +95,11 @@ Note-
 **what will be your-mailchimp-api-key?**
 
 Your Mailchimp API Key is a unique identifier for your Mailchimp account that allows you to access Mailchimp's API. You can find your API Key in your Mailchimp account under the API Keys section. To create or view your API Key, log in to your Mailchimp account, go to your Account settings, and then click on the Extras dropdown menu and select API Keys. From there, you can create a new API Key or copy an existing one.
+
+**To find your Mailchimp API Key, follow these steps:**
+
+* Login to your Mailchimp account.
+* Click on your profile name in the top right corner and select "Account".
+* Click on "Extras" and then select "API Keys".
+* If you have an API key already, you will see it listed. If not, click the "Create A Key" button to generate a new API key.
+Your API key will be a string of characters that you will need to copy and paste into your Node.js project where you want to use the Mailchimp API.
