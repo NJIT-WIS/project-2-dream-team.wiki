@@ -6,63 +6,42 @@ Both Mailchimp and Nodemailer are popular in their respective domains. If you wa
 
 In terms of ease of implementation, Nodemailer is relatively straightforward to use, while Mailchimp may require more setup and configuration.
 
-you can use Nodemailer to send emails on form submission. Here's what you need to do:
+**If you just want to implement subscribing with entering the email address and hitting the subscribe button, then you can use Mailchimp.**
 
-1. First, you need to **install Nodemailer in your project**. You can use the following command to install Nodemailer:
+Here are the steps to implement Mailchimp subscription:
 
-npm install nodemailer
+First, create an account on the Mailchimp website and login to your account.
+Create a new audience (list) where the subscribers will be added.
+Go to the audience settings and select "Signup forms".
+Choose "Embedded forms" and select the fields you want to include in your form.
+Copy the embed code and paste it in the index.html file where you want to display the form.
+Next, install the "mailchimp-api-v3" npm package by running the command npm install mailchimp-api-v3 in the terminal.
+In the index.js file, import the mailchimp API and configure the API key and list ID.
+javascript
+Copy code
+const Mailchimp = require('mailchimp-api-v3')
+const apiKey = 'your-mailchimp-api-key'
+const listId = 'your-mailchimp-list-id'
 
-2. Next, you need to **import Nodemailer in your footer.js file**:
-
-const nodemailer = require('nodemailer');
-
-3. **Create a Nodemailer transport object with your SMTP configuration**:
-
-const transporter = nodemailer.createTransport({
-  host: 'your.smtp.server.com',
-  port: 587,
-  secure: false,
-  auth: {
-    user: 'your_smtp_username',
-    pass: 'your_smtp_password',
-  },
-});
-Replace the values for host, port, user and pass with your own SMTP server configuration details.
-
-4. When the form is submitted, you need to **send the email using Nodemailer**:
-
-const handleSubmit = async (event) => {
-  event.preventDefault();
-
-  const formData = new FormData(event.target);
-
-  const mailOptions = {
-    from: formData.get('email'),
-    to: 'your_email_address@example.com',
-    subject: 'New subscription request',
-    text: `Email: ${formData.get('email')}`,
-  };
-
+const mailchimp = new Mailchimp(apiKey)
+In the form submit function, use the mailchimp API to add the email to the list.
+javascript
+Copy code
+const subscribe = async (email) => {
   try {
-    await transporter.sendMail(mailOptions);
-    alert('Subscription request sent successfully!');
+    const result = await mailchimp.request({
+      method: 'post',
+      path: `/lists/${listId}/members`,
+      body: {
+        email_address: email,
+        status: 'subscribed'
+      }
+    })
+    console.log(result)
   } catch (error) {
-    alert('An error occurred while sending the subscription request.');
-    console.error(error);
+    console.log(error)
   }
-};
-This code creates a mailOptions object with the from, to, subject and text fields. Replace the to value with your own email address. The text field includes the email entered by the user.
-
-Then, the code uses the transporter.sendMail() method to send the email. If the email is sent successfully, it shows a success message to the user. If there's an error, it shows an error message in the console.
-
-5. You can call this handleSubmit function when the form is submitted by adding it to the onSubmit attribute of the form:
-
-<form onSubmit={handleSubmit}>
-  ...
-</form>
-
-With these changes, the email functionality using Nodemailer should be implemented in your footer.js file.
-
-
+}
+Call the subscribe function with the email entered by the user in the form.
 
 
