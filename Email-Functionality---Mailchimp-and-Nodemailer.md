@@ -103,3 +103,6 @@ Your Mailchimp API Key is a unique identifier for your Mailchimp account that al
 * Click on "Extras" and then select "API Keys".
 * If you have an API key already, you will see it listed. If not, click the "Create A Key" button to generate a new API key.
 Your API key will be a string of characters that you will need to copy and paste into your Node.js project where you want to use the Mailchimp API.
+
+
+<img width="1429" alt="Screenshot 2023-04-29 at 5 53 20 PM" src="https://user-images.githubusercontent.com/111255700/235325645-98bba9c1-58ce-45da-bff8-955e1a53c713.png">
