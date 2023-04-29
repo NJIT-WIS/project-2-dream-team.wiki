@@ -80,4 +80,18 @@ const mailchimp = new Mailchimp(apiKey)
 `}`
 9. Call the subscribe function with the email entered by the user in the form.
 
+Note-
+**You can create a new list in Mailchimp and get its List ID by following these steps:**
 
+* Log in to your Mailchimp account.
+* Click on the "Audience" tab at the top of the page.
+* Click on "All contacts" dropdown and select "Create a new audience".
+* Follow the steps to create a new audience and click "Save".
+* Go back to the "Audience" tab and click on the audience you just created.
+* Click on the "Settings" dropdown and select "Audience fields and |MERGE| tags".
+* Scroll down to the "Audience ID" section and you will find your List ID.
+* You can use this List ID in your Node.js project to subscribe users to this list using Mailchimp API.
+
+**what will be your-mailchimp-api-key?**
+
+Your Mailchimp API Key is a unique identifier for your Mailchimp account that allows you to access Mailchimp's API. You can find your API Key in your Mailchimp account under the API Keys section. To create or view your API Key, log in to your Mailchimp account, go to your Account settings, and then click on the Extras dropdown menu and select API Keys. From there, you can create a new API Key or copy an existing one.
