@@ -8,15 +8,15 @@ In terms of ease of implementation, Nodemailer is relatively straightforward to 
 
 you can use Nodemailer to send emails on form submission. Here's what you need to do:
 
-1. First, you need to install Nodemailer in your project. You can use the following command to install Nodemailer:
+1. First, you need to **install Nodemailer in your project**. You can use the following command to install Nodemailer:
 
 npm install nodemailer
 
-2. Next, you need to import Nodemailer in your footer.js file:
+2. Next, you need to **import Nodemailer in your footer.js file**:
 
 const nodemailer = require('nodemailer');
 
-3. Create a Nodemailer transport object with your SMTP configuration:
+3. **Create a Nodemailer transport object with your SMTP configuration**:
 
 const transporter = nodemailer.createTransport({
   host: 'your.smtp.server.com',
@@ -29,7 +29,7 @@ const transporter = nodemailer.createTransport({
 });
 Replace the values for host, port, user and pass with your own SMTP server configuration details.
 
-4. When the form is submitted, you need to send the email using Nodemailer:
+4. When the form is submitted, you need to **send the email using Nodemailer**:
 
 const handleSubmit = async (event) => {
   event.preventDefault();
@@ -55,7 +55,7 @@ This code creates a mailOptions object with the from, to, subject and text field
 
 Then, the code uses the transporter.sendMail() method to send the email. If the email is sent successfully, it shows a success message to the user. If there's an error, it shows an error message in the console.
 
-6. You can call this handleSubmit function when the form is submitted by adding it to the onSubmit attribute of the form:
+5. You can call this handleSubmit function when the form is submitted by adding it to the onSubmit attribute of the form:
 
 <form onSubmit={handleSubmit}>
   ...
