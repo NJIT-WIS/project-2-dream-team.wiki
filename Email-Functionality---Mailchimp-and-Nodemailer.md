@@ -106,7 +106,8 @@ Your API key will be a string of characters that you will need to copy and paste
 
 
 ## **References:**
-1. https://mailchimp.com/help/getting-started-audience/
-2. https://youtu.be/6jKpsVWrTLQ
+1. https://mailchimp.com/help/add-a-signup-form-to-your-website/ 
+2. https://mailchimp.com/help/getting-started-audience/
+3. https://youtu.be/6jKpsVWrTLQ
 
 
