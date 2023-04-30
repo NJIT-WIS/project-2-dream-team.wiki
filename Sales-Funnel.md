@@ -48,7 +48,7 @@ Social Media Sharing: We will ensure that our blog posts are easily shareable on
 
 # Test
 
-* Meta Data (SEO): We can track the search engine rankings and click-through rates for our website pages using tools such as Google Analytics and Google Search Console.
+* Meta Data (SEO): We can track the search engine rankings and click-through rates for our website pages using tools such as Google Analytics and Playwright Tests.
 
 * Blog Posts: We can track the page views, time spent on page, and social media shares for each blog post using Google Analytics and social media analytics tools.
 
