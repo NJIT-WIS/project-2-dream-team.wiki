@@ -24,4 +24,8 @@ This command will use the package-lock.json file to install the exact dependency
 7. Configure the Node.js interpreter in PyCharm by going to "File" > "Settings" (or "Preferences" on macOS) > "Languages & Frameworks" > "Node.js and NPM". Click the "..." button next to the "Node interpreter" field and choose the installed Node.js interpreter. Click "OK" to save the changes.
 
 # Conclusion
-By following these steps, you have set up a consistent Node.js development environment in PyCharm for your project. All developers can now work with the same dependency versions, minimizing the chances of conflicts or bugs caused by differences in package versions. Remember to keep both the package.json and package-lock.json files updated and shared within your team to maintain a consistent environment across different machines.
+By following these steps, you have set up a consistent Node.js development environment in PyCharm for your project. 
+
+**All developers can now work with the same dependency versions, minimizing the chances of conflicts or bugs caused by differences in package versions. **
+
+Remember to keep both the package.json and package-lock.json files updated and shared within your team to maintain a consistent environment across different machines.
