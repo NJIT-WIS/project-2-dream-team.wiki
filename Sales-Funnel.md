@@ -29,7 +29,7 @@ Blog Posts: We will  create blog posts that provide valuable content to our targ
 
 Social Media Access: We will implement social media buttons in the footer of our website, making it easy for users to access our social media pages. By clicking on the buttons, users can easily navigate to our social media platforms.
 
-Social media access have been set up in the menu.json within the footer of each page on the website. Also, social media access was set up in the about.md file for users to access social media through our about page.
+* Social media access have been set up in the menu.json within the footer of each page on the website. Also, social media access was set up in the about.md file for users to access social media through our about page.
 
 ## 2. Discovery
 
