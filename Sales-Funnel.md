@@ -19,12 +19,17 @@ Sales funnel approach for school administrators: create awareness, provide info,
 # Implementation
 ## 1. Awareness
 
-Meta Data (SEO): We will ensure that all our web pages have appropriate meta data, including titles, descriptions, and keywords. This will help search engines understand the content of our pages and make them more likely to appear in search results.
+Meta Data (SEO): We will ensure that all our web pages have appropriate meta data, including titles, descriptions, and keywords. This will help search engines understand the content of our pages and make them more likely to appear in search results. 
+
+* Meta tags were set up in the Markdown files in the content directory, the homepage meta tags were set up in the config.json file in the config directory, and the _document.js file in the pages directory.
 
 Blog Posts: We will  create blog posts that provide valuable content to our target audience.
 
+* Blog posts were created in the content/posts directory and placed as markdown files ex: post-1.md 
+
 Social Media Access: We will implement social media buttons in the footer of our website, making it easy for users to access our social media pages. By clicking on the buttons, users can easily navigate to our social media platforms.
 
+Social media access have been set up in the menu.json within the footer of each page on the website. Also, social media access was set up in the about.md file for users to access social media through our about page.
 
 ## 2. Discovery
 
@@ -38,6 +43,8 @@ About Page: The about page will provide potential learners with information abou
 
 Volunteer Benefits: We will create a page on our website that clearly outlines the benefits of volunteering with our organization. This could include personal and professional development opportunities, the chance to make a positive impact in the community, and the chance to meet new people.
 
+A volunteer.md file was created in the content directory that houses this page's information
+
 ## 4. Action
 
 Volunteer Contact Form: We will provide potential volunteers with a clear and easy-to-use application form on our website, making it easy for them to apply to volunteer with our organization.
@@ -45,6 +52,10 @@ Volunteer Contact Form: We will provide potential volunteers with a clear and ea
 ## 5. Loyalty
 
 Social Media Sharing: We will ensure that our blog posts are easily shareable on social media platforms such as Twitter, Facebook, and LinkedIn. This will help to increase the reach of our content and drive more traffic to our website.
+
+* Social Media Sharing has been set up in the layout/components directory under the share.js file
+
+* This code defines a functional component named Share which displays social media share buttons for Facebook, Twitter, LinkedIn, and Pinterest. The component imports the config object from a configuration file (@config/config.json). The config object is used to extract the base_url property, which represents the base URL of the website. The Share component takes in several props including title, description, slug, and className. These props are used to construct the share links for each social media platform. The component returns an unordered list (ul) containing list items (li) for each social media platform. Each list item contains an anchor (a) tag which links to the corresponding social media share URL. The anchor tag also contains an icon from the react-icons/io5 package.
 
 # Test
 
