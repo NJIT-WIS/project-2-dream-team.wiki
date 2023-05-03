@@ -43,7 +43,7 @@ About Page: The about page will provide potential learners with information abou
 
 Volunteer Benefits: We will create a page on our website that clearly outlines the benefits of volunteering with our organization. This could include personal and professional development opportunities, the chance to make a positive impact in the community, and the chance to meet new people.
 
-A volunteer.md file was created in the content directory that houses this page's information
+* A volunteer.md file was created in the content directory that houses this page's information
 
 ## 4. Action
 
