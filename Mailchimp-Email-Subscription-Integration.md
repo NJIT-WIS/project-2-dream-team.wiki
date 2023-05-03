@@ -5,7 +5,7 @@ The integration of Mailchimp allows users to subscribe to newsletters and update
 
 # Implementation
 
-**Flow for Mailchimp API integration:**
+**Flow for Mailchimp API integration:** - This flow covers the entire process of integrating Mailchimp into our Next.js application, from the frontend form submission to the backend API call and the final response handling
 
 * User enters their email address and clicks the "Submit" button on website's frontend.
 * Upon clicking the "Submit" button, a JavaScript function makes a POST request to your Next.js application's /api/subscribe endpoint, sending the email address in the request body.
@@ -29,8 +29,6 @@ Back on the frontend, the JavaScript function that initiated the API call receiv
 
 a. If the response is a success, it displays a success message to the user.
 b. If there's an error, it displays an error message to the user.
-
-This flow covers the entire process of integrating Mailchimp into your Next.js application, from the frontend form submission to the backend API call and the final response handling.
 
 ## 1. Subscription Form
 
