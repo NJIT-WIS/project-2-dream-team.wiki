@@ -41,13 +41,29 @@ About Page: The about page will provide potential learners with information abou
 
 ## 3. Evaluation/Decision
 
-Volunteer Benefits: We will create a page on our website that clearly outlines the benefits of volunteering with our organization. This could include personal and professional development opportunities, the chance to make a positive impact in the community, and the chance to meet new people.
+Resources Page: Provide detailed information about the MyWebClass.org project, addressing any potential concerns or questions users might have. Offer comprehensive documentation, FAQs, testimonials, and support channels to help users make an informed decision.
 
-* A volunteer.md file was created in the content directory that houses this page's information
+Services: Services: Detailed page about the following services that are offered from MyWebClass:
+
+* Comprehensive learning platform that empowers students with cutting-edge software engineering skills.
+* Detailed documentation and guidance from experienced mentors to help users successfully complete the simulation.
+* Active community forums, chat groups, or mentorship programs to assist users as they navigate the project and develop their skills.
+* AI-driven learning approach and agile and lean methodologies that provide a personalized learning experience.
+* Regular updates and improvements to the platform that reflect the latest trends and best practices in education and technology.
+* User-friendly and interactive learning experience that engages and inspires students.
+* Professional and personal development opportunities that will enhance their resumes and portfolios.
+* Commitment to providing quality education and technology to all students, regardless of their backgrounds.
+
+Join the Community Benefits: We will create a page on our website that clearly outlines the benefits of joiniing the platform. This could include personal and professional development opportunities, the chance to make a positive impact in the community, and the chance to meet new people.
+
+* A join.md file was created in the content directory that houses this page's information - links the contact form in a button
 
 ## 4. Action
 
-Volunteer Contact Form: We will provide potential volunteers with a clear and easy-to-use application form on our website, making it easy for them to apply to volunteer with our organization.
+Registration Contact Form: We will provide potential users with a clear and easy-to-use application form on our website, making it easy for them to apply to volunteer with our organization.
+
+Subscribe button: A subscribe button that they can use to sign up to receive any updates
+* Found in the page footer
 
 ## 5. Loyalty
 
