@@ -43,7 +43,7 @@ About Page: The about page will provide potential learners with information abou
 
 Resources Page: Provide detailed information about the MyWebClass.org project, addressing any potential concerns or questions users might have. Offer comprehensive documentation, FAQs, testimonials, and support channels to help users make an informed decision.
 
-Services: Services: Detailed page about the following services that are offered from MyWebClass:
+Services: Detailed page about the following services that are offered from MyWebClass:
 
 * Comprehensive learning platform that empowers students with cutting-edge software engineering skills.
 * Detailed documentation and guidance from experienced mentors to help users successfully complete the simulation.
