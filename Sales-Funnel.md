@@ -21,9 +21,9 @@ Sales funnel approach for school administrators: create awareness, provide info,
 
 Meta Data (SEO): We will ensure that all our web pages have appropriate meta data, including titles, descriptions, and keywords. This will help search engines understand the content of our pages and make them more likely to appear in search results. 
 
-* Meta tags were set up in the Markdown files in the content directory, the homepage meta tags were set up in the config.json file in the config directory, and the _document.js file in the pages directory.
+* Meta tags were set up in the Markdown files in the content directory, the homepage meta tags were set up in the config.json file in the config directory, the _document.js, and the _apps.js file in the pages directory.
 
-Blog Posts: We will  create blog posts that provide valuable content to our target audience.
+Blog Posts: We will create blog posts that provide valuable content to our target audience.
 
 * Blog posts were created in the content/posts directory and placed as markdown files ex: post-1.md 
 
