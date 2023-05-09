@@ -1,0 +1,1 @@
+Originally home page used to be the blogs page
